@@ -13,6 +13,7 @@ BuildRequires:  make
 
 Requires:       xcompmgr
 Provides:       regolith-compositor
+Conflicts:      regolith-compositor
 
 %description
 A compositor init that uses xcompmgr.
