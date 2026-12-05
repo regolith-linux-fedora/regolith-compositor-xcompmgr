@@ -13,6 +13,7 @@ BuildRequires:  make
 
 Requires:       xcompmgr
 Provides:       regolith-compositor
+Conflicts:      regolith-compositor
 
 %description
 A compositor init that uses xcompmgr.
@@ -28,8 +29,9 @@ A compositor init that uses xcompmgr.
 %make_install -f fedora/Makefile PREFIX=%{_prefix} LIBDIR=%{_libdir} SYSCONFDIR=%{_sysconfdir}
 
 %files
+%dir /usr/share/regolith-compositor
 /usr/share/regolith-compositor/init
 
 %changelog
-* Fri Nov 20 2026 Joseph Moon <joemoonmeta@meta.com> - 1.4.1-1
+* Sat Dec 05 2026 Joseph Moon <joemoonmeta@meta.com> - 1.4.1-1
 - Initial Fedora packaging generated from debian/ (Regolith Fedora POC)
